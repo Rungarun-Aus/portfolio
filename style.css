@@ -1,0 +1,212 @@
+:root {
+  /* แก้ไข: สีหลักของธีม (สีน้ำเงินกรมท่า) */
+  --portfolio-accent: #162b4d;
+  --portfolio-accent-hover: #1f3c6b;
+  --portfolio-accent-soft: rgba(22, 43, 77, 0.08);
+  --portfolio-accent-border: rgba(22, 43, 77, 0.18);
+  --portfolio-accent-ink: #162b4d;
+  --portfolio-glamour-sheen: linear-gradient(
+    135deg,
+    rgba(22, 43, 77, 0.07) 0%,
+    rgba(255, 255, 255, 0.94) 55%,
+    rgba(22, 43, 77, 0.04) 100%
+  );
+  --portfolio-surface: #ffffff;
+  --portfolio-surface-alt: #f4f6fa;
+  --portfolio-shadow: 0 12px 32px rgba(15, 29, 53, 0.07);
+}
+
+[data-bs-theme="dark"] {
+  --portfolio-accent: #274b82;
+  --portfolio-accent-hover: #325ea0;
+  --portfolio-accent-soft: rgba(154, 184, 232, 0.12);
+  --portfolio-accent-border: rgba(169, 196, 235, 0.24);
+  --portfolio-accent-ink: #c8daf5;
+  --portfolio-glamour-sheen: linear-gradient(
+    135deg,
+    rgba(39, 75, 130, 0.28) 0%,
+    rgba(19, 28, 44, 0.96) 55%,
+    rgba(39, 75, 130, 0.16) 100%
+  );
+  --portfolio-surface: #131c2c;
+  --portfolio-surface-alt: #0e1522;
+  --portfolio-shadow: 0 14px 36px rgba(0, 0, 0, 0.38);
+  --bs-body-bg: #0b111c;
+  --bs-body-color: #e6ecf5;
+  --bs-secondary-color: #aebcd1;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Noto Sans Thai", "Sarabun", "Segoe UI", system-ui, -apple-system, sans-serif;
+  line-height: 1.75;
+}
+
+section[id] {
+  scroll-margin-top: 5.25rem;
+}
+
+.site-header {
+  border-top: 4px solid var(--portfolio-accent);
+}
+
+.portfolio-navbar {
+  background-color: var(--portfolio-surface);
+  border-color: var(--portfolio-accent-border) !important;
+}
+
+.portfolio-brand {
+  color: var(--portfolio-accent-ink);
+  letter-spacing: 0.01em;
+}
+
+.portfolio-brand:hover,
+.portfolio-brand:focus {
+  color: var(--portfolio-accent-ink);
+}
+
+.portfolio-navbar .nav-link {
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.portfolio-navbar .nav-link:hover,
+.portfolio-navbar .nav-link:focus {
+  color: var(--portfolio-accent-ink);
+}
+
+.portfolio-theme-btn {
+  color: var(--portfolio-accent-ink);
+  border: 1px solid var(--portfolio-accent-border);
+  background-color: var(--portfolio-accent-soft);
+  font-weight: 500;
+}
+
+.portfolio-theme-btn:hover,
+.portfolio-theme-btn:focus {
+  color: #ffffff;
+  background-color: var(--portfolio-accent);
+  border-color: var(--portfolio-accent);
+}
+
+.portfolio-heading,
+.portfolio-subheading {
+  font-family: Georgia, "Noto Serif Thai", "Times New Roman", serif;
+  color: var(--portfolio-accent-ink);
+  letter-spacing: 0.01em;
+}
+
+.portfolio-section-line {
+  width: 3.25rem;
+  height: 3px;
+  border-radius: 999px;
+  background-color: var(--portfolio-accent);
+}
+
+.portfolio-section-alt {
+  background-color: var(--portfolio-surface-alt);
+}
+
+.portfolio-hero-card,
+.portfolio-contact-card {
+  background: var(--portfolio-glamour-sheen);
+  border: 1px solid var(--portfolio-accent-border);
+  box-shadow: var(--portfolio-shadow);
+}
+
+.portfolio-hero-card {
+  border-left: 5px solid var(--portfolio-accent);
+}
+
+.portfolio-contact-card {
+  max-width: 44rem;
+}
+
+.portfolio-badge {
+  background-color: var(--portfolio-accent);
+  color: #f8fafc;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  padding: 0.45em 0.9em;
+}
+
+.portfolio-btn-primary {
+  background-color: var(--portfolio-accent);
+  border: 1px solid var(--portfolio-accent);
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.portfolio-btn-primary:hover,
+.portfolio-btn-primary:focus {
+  background-color: var(--portfolio-accent-hover);
+  border-color: var(--portfolio-accent-hover);
+  color: #ffffff;
+}
+
+.portfolio-btn-outline {
+  color: var(--portfolio-accent-ink);
+  border: 1px solid var(--portfolio-accent-border);
+  background-color: var(--portfolio-surface);
+  font-weight: 500;
+}
+
+.portfolio-btn-outline:hover,
+.portfolio-btn-outline:focus {
+  color: #ffffff;
+  background-color: var(--portfolio-accent);
+  border-color: var(--portfolio-accent);
+}
+
+.portfolio-card {
+  background-color: var(--portfolio-surface);
+  border: 1px solid var(--portfolio-accent-border);
+  box-shadow: var(--portfolio-shadow);
+}
+
+.portfolio-card-accent {
+  border-top: 3px solid var(--portfolio-accent);
+}
+
+.portfolio-timeline {
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.portfolio-timeline::before {
+  content: "";
+  position: absolute;
+  left: 0.35rem;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  width: 2px;
+  background-color: var(--portfolio-accent-border);
+}
+
+.portfolio-timeline-item {
+  position: relative;
+}
+
+.portfolio-timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -1.38rem;
+  top: 0.48rem;
+  width: 0.625rem;
+  height: 0.625rem;
+  border-radius: 50%;
+  background-color: var(--portfolio-accent);
+}
+
+.portfolio-period,
+.portfolio-org {
+  color: var(--portfolio-accent-ink);
+}
+
+.portfolio-footer {
+  background-color: var(--portfolio-surface);
+  border-color: var(--portfolio-accent-border) !important;
+}
